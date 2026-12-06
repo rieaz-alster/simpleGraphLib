@@ -2,6 +2,7 @@
 #define SIMPLEGRAPH_H
 
 #include "renderer.h"
+#include <memory>
 
 class SimpleGraph {
 public:

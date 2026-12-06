@@ -1,4 +1,9 @@
-class OpenGLESRenderer : public Renderer
+#ifndef _OPENGLES2RENDERER_H_
+#define _OPENGLES2RENDERER_H_
+
+#include "renderer.h"
+
+class OpenGLES2Renderer : public Renderer
 {
 protected:
   	GLint COLOR_ARRAY, TEXTURE_ARRAY, VERTEX_ARRAY;
@@ -270,3 +275,5 @@ protected:
 
 	int m_circleEdgeCount;
 };
+
+#endif // _OPENGLES2RENDERER_H_
